@@ -1,0 +1,19 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "<img src=1 onasd=a onerror=\"document.title='bbx-geo-1'\">",
+    "html": "<svg onload=\"document.title='bbx-geo-2'\"></svg>"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}
