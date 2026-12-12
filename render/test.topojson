@@ -1,0 +1,10 @@
+{
+ "type": "Topology",
+ "objects": {
+  "bbx": {
+   "type": "GeometryCollection",
+   "geometries": []
+  }
+ },
+ "arcs": []
+}
