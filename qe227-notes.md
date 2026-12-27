@@ -3,3 +3,4 @@
 Commit message and PR HTML field test file for row2.
 
 P1 <i data-qe227="1">x</i> (C1)
+P4 "><i data-qe227=4> and '><i data-qe227=5> (C2)
